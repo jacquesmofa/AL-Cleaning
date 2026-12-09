@@ -7,7 +7,7 @@ export default function NotFound() {
   const { t, to } = useLang();
   return (
     <section className="wrap py-24 lg:py-32">
-      <p className="display text-8xl text-moss">404</p>
+      <p className="display text-8xl text-marine">404</p>
       <h1 className="mt-6 text-4xl font-extrabold sm:text-6xl">{t(ui.c.notFoundTitle)}</h1>
       <p className="mt-4 max-w-xl text-lg text-slate">{t(ui.c.notFoundText)}</p>
       <Link to={to('/')} className="btn btn-ink mt-8">{t(ui.c.backHome)}<Icon name="arrow" className="h-4 w-4" /></Link>

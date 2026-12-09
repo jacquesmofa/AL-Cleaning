@@ -21,7 +21,7 @@ export function Areas() {
                 <Photo src={a.image} alt="" sizes={a.home ? '66vw' : '33vw'} className="absolute inset-0 h-full w-full object-cover opacity-80 transition-transform duration-700 group-hover:scale-105" />
                 <span className="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-transparent" />
                 <span className="relative p-7">
-                  {a.home && <span className="mb-3 inline-block rounded-full bg-lemon px-3 py-1 text-xs font-bold text-ink">{t(ui.c.headquarters)}</span>}
+                  {a.home && <span className="mb-3 inline-block rounded-full bg-azure px-3 py-1 text-xs font-bold text-ink">{t(ui.c.headquarters)}</span>}
                   <span className={`display block ${a.home ? 'text-6xl sm:text-8xl' : 'text-4xl'}`}>{a.name}</span>
                   <span className="mt-2 block text-sm text-white/75">{(lang === 'fr' ? a.neighborhoodsFr : a.neighborhoods).join(' · ')}</span>
                 </span>
@@ -53,7 +53,7 @@ export function Area() {
           <h1 className="display mt-4 !break-normal" style={{ fontSize: `min(9rem, ${(118 / (a.name.length * 0.95)).toFixed(1)}vw)`, overflowWrap: 'normal' }}><span className="swipe">{a.name}</span></h1>
           <Title as="h2" text={a.title} className="mt-6 max-w-3xl text-2xl font-bold sm:text-3xl" echoClass="text-base" />
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link to={to('/quote')} className="btn btn-lemon">{t(c.getQuoteIn)} {a.name}<Icon name="arrow" className="h-4 w-4" /></Link>
+            <Link to={to('/quote')} className="btn btn-azure">{t(c.getQuoteIn)} {a.name}<Icon name="arrow" className="h-4 w-4" /></Link>
             <a href={`tel:${site.phoneLink}`} className="btn btn-line text-white"><Icon name="phone" className="h-4 w-4" />{tel(lang)}</a>
           </div>
         </div>
@@ -63,7 +63,7 @@ export function Area() {
           <p className="text-xl leading-relaxed">{t(a.text)}</p>
           <h2 className="mt-12 text-3xl font-extrabold">{t(c.neighbourhoods)}</h2>
           <ul className="mt-6 flex flex-wrap gap-2">
-            {(lang === 'fr' ? a.neighborhoodsFr : a.neighborhoods).map((n) => <li key={n} className="flex items-center gap-2 rounded-full bg-white px-4 py-2 font-medium ring-1 ring-line"><Icon name="pin" className="h-4 w-4 text-moss" />{n}</li>)}
+            {(lang === 'fr' ? a.neighborhoodsFr : a.neighborhoods).map((n) => <li key={n} className="flex items-center gap-2 rounded-full bg-white px-4 py-2 font-medium ring-1 ring-line"><Icon name="pin" className="h-4 w-4 text-marine" />{n}</li>)}
           </ul>
           <a href={map} target="_blank" rel="noopener" className="mt-6 inline-flex items-center gap-2 font-semibold underline underline-offset-4">Google Maps<Icon name="arrowUp" className="h-4 w-4" /></a>
           <h2 className="mt-14 text-3xl font-extrabold">{t(ui.nav.services)} · {a.name}</h2>
@@ -78,7 +78,7 @@ export function Area() {
           </ul>
         </div>
         <aside className="lg:col-span-5">
-          <figure className="rounded-[2rem] bg-lemon p-8 lg:sticky lg:top-28">
+          <figure className="rounded-[2rem] bg-suds p-8 ring-1 ring-glint lg:sticky lg:top-28">
             <Stars />
             <blockquote className="mt-4 text-lg font-medium">{t(home.review.text)}</blockquote>
             <figcaption className="mt-4 text-sm font-semibold">{home.review.name} · {home.review.place}</figcaption>
@@ -104,7 +104,7 @@ export function About() {
           <Title as="h2" text={a.storyTitle} className="text-4xl font-extrabold sm:text-5xl" echoClass="text-lg" />
           <div className="mt-8 space-y-5 text-lg text-slate">{a.story.map((p, i) => <p key={i}>{t(p)}</p>)}</div>
           <div className="mt-10 rounded-[1.75rem] bg-ink p-8 text-white on-ink">
-            <Icon name="sparkle" className="h-7 w-7 text-lemon" />
+            <Icon name="sparkle" className="h-7 w-7 text-azure" />
             <h3 className="mt-4 text-2xl font-extrabold">{t(a.ownerTitle)}</h3>
             <p className="mt-3 text-white/75">{t(a.ownerText)}</p>
           </div>
@@ -117,7 +117,7 @@ export function About() {
           <ul className="mt-12 grid gap-4 md:grid-cols-2">
             {a.values.map((v, i) => (
               <li key={i} className="lift flex gap-5 rounded-[1.75rem] bg-porcelain p-7 ring-1 ring-line" data-reveal style={{ ['--d' as string]: `${(i % 2) * 90}ms` }}>
-                <span className="display text-5xl text-moss">0{i + 1}</span>
+                <span className="display text-5xl text-marine">0{i + 1}</span>
                 <span><h3 className="text-2xl font-extrabold">{t(v.title)}</h3><p className="mt-2 text-slate">{t(v.text)}</p></span>
               </li>
             ))}
@@ -170,7 +170,7 @@ export function Book() {
         <ol className="grid gap-4 sm:grid-cols-3">
           {(site.bookingCalendarOn ? book.steps : book.requestSteps).map((s, i) => (
             <li key={i} className="flex items-center gap-4 rounded-[1.5rem] bg-white p-6 ring-1 ring-line">
-              <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-lemon font-bold">{i + 1}</span><span className="font-semibold">{t(s)}</span>
+              <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-azure font-bold text-white">{i + 1}</span><span className="font-semibold">{t(s)}</span>
             </li>
           ))}
         </ol>
@@ -180,7 +180,7 @@ export function Book() {
           ) : (
             <div className="grid place-items-center gap-5 px-6 py-20 text-center">
               <Icon name="calendar" className="h-12 w-12" />
-              <button type="button" onClick={() => setOpen(true)} className="btn btn-lemon text-lg">{t(book.open)}<Icon name="arrow" className="h-4 w-4" /></button>
+              <button type="button" onClick={() => setOpen(true)} className="btn btn-azure text-lg">{t(book.open)}<Icon name="arrow" className="h-4 w-4" /></button>
               <p className="max-w-md text-sm text-slate">{t(book.calendarNote)}</p>
               <p className="text-sm">{lang === 'fr' ? 'Vous préférez parler à quelqu’un?' : 'Prefer to talk to someone?'} <a href={`tel:${site.phoneLink}`} className="font-bold underline">{tel(lang)}</a> · <Link to={to('/quote')} className="font-bold underline">{t(ui.c.getPrice)}</Link></p>
             </div>
@@ -207,15 +207,15 @@ export function Contact() {
       <section className="wrap grid gap-5 py-16 sm:grid-cols-2 lg:py-24">
         {cards.map((x, i) => (
           <a key={x.icon} href={x.href} target={x.icon === 'whatsapp' ? '_blank' : undefined} rel="noopener" className="group lift flex items-center gap-5 rounded-[1.75rem] bg-white p-7 ring-1 ring-line" data-reveal style={{ ['--d' as string]: `${i * 70}ms` }}>
-            <span className="grid h-16 w-16 shrink-0 place-items-center rounded-2xl bg-lemon transition-transform group-hover:rotate-6"><Icon name={x.icon} className="h-7 w-7" /></span>
+            <span className="grid h-16 w-16 shrink-0 place-items-center rounded-2xl bg-azure text-white transition-transform group-hover:rotate-6"><Icon name={x.icon} className="h-7 w-7" /></span>
             <span className="min-w-0"><span className="block text-sm font-semibold uppercase tracking-[.12em] text-slate">{t(x.label)}</span><span className="block break-all text-2xl font-extrabold" style={{ fontFamily: 'var(--font-display)' }}>{x.value}</span></span>
           </a>
         ))}
         <div className="rounded-[1.75rem] bg-ink p-7 text-white on-ink sm:col-span-2">
           <p className="flex flex-wrap items-center gap-x-8 gap-y-3">
-            <span className="flex items-center gap-2"><Icon name="pin" className="h-5 w-5 text-lemon" />Brampton (ON) · {areas.items.length - 1}+ {lang === 'fr' ? 'autres villes du GTA' : 'more GTA cities'}</span>
-            <span className="flex items-center gap-2"><Icon name="clock" className="h-5 w-5 text-lemon" />{t(c.hoursValue)}</span>
-            <span className="flex items-center gap-2"><Icon name="globe" className="h-5 w-5 text-lemon" />English · Français</span>
+            <span className="flex items-center gap-2"><Icon name="pin" className="h-5 w-5 text-azure" />Brampton (ON) · {areas.items.length - 1}+ {lang === 'fr' ? 'autres villes du GTA' : 'more GTA cities'}</span>
+            <span className="flex items-center gap-2"><Icon name="clock" className="h-5 w-5 text-azure" />{t(c.hoursValue)}</span>
+            <span className="flex items-center gap-2"><Icon name="globe" className="h-5 w-5 text-azure" />English · Français</span>
           </p>
         </div>
       </section>

@@ -35,10 +35,10 @@ const BRANDS: Record<string, string> = {
 
 };
 
-export default function Icon({ name, className = 'w-5 h-5', label }: { name: string; className?: string; label?: string }) {
+export default function Icon({ name, className = 'w-5 h-5', label, style }: { name: string; className?: string; label?: string; style?: React.CSSProperties }) {
   const brand = BRANDS[name];
   return (
-    <svg viewBox="0 0 24 24" className={className} aria-hidden={label ? undefined : true} role={label ? 'img' : undefined} aria-label={label}
+    <svg viewBox="0 0 24 24" className={className} style={style} aria-hidden={label ? undefined : true} role={label ? 'img' : undefined} aria-label={label}
       fill={brand ? 'currentColor' : 'none'} stroke={brand ? 'none' : 'currentColor'} strokeWidth={brand ? 0 : 1.8} strokeLinecap="round" strokeLinejoin="round">
       <path d={brand ?? PATHS[name]} fillRule={name === 'Instagram' || name === 'whatsapp' ? 'evenodd' : undefined} />
     </svg>

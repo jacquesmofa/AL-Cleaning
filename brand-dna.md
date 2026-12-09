@@ -9,20 +9,21 @@
 4. **References:** ❓ ask the client.
 5. **Real assets:** none yet (no logo, no real job photos). Pexels stock until then.
 
-## 2. Design system
+## 2. Design system (blue version, 9 Dec 2026, at Jacques' request)
 | Token | Hex | Meaning |
 |---|---|---|
-| ink | `#121410` | confidence; header, hero, footer |
-| lemon | `#e2f24b` | freshness and action (buttons, highlight sweep) |
-| porcelain | `#f7f7f2` | a just-cleaned surface (page background) |
-| suds | `#dcebf5` | soap-bubble tint for quiet panels |
-| moss | `#3f5a12` | small accents and focus rings on light backgrounds |
+| ink | `#08193a` | deep marine: confidence (header, footer) |
+| azure | `#2f8cff` → azure-deep `#1268d9` | sparkling blue: clean, the main actions (gradient buttons) |
+| glint | `#a9d3ff` | the highlight that sweeps across key words |
+| porcelain | `#f5f9ff` | a just-polished surface (page background) |
+| suds | `#dcecfb` | soap-bubble tint for quiet panels |
 
-- **Type:** Archivo Variable, expanded (125% width) uppercase for headlines + Onest for text. Not used by any other client. Deliberately not the blue/green "cleaning company" look (Sparkle Empire is blue/teal).
+- **Type:** Archivo Variable, expanded uppercase headlines + Onest for text.
+- **Not Sparkle Empire:** Sparkle Empire uses Tailwind sky `#0ea5e9` + teal; AL uses a royal azure on deep marine, no teal, expanded uppercase type.
 - **Signature moments:**
-  1. **The squeegee sweep**: a lemon band wipes across key words as they appear.
-  2. **Sheen**: a streak of light crosses photos on hover, like freshly wiped glass; the hero photo is "wiped in" on arrival.
-  3. **Instant estimate** in the hero: the price is the first thing a visitor can touch.
-  4. The bilingual echo under every title (EN/FR tag), and the always-visible lemon EN | FR switch.
+  1. **Hero slideshow**: 7 bright, sharp photos, crossfade with a slow zoom, twinkling sparkles, a progress bar and a caption that links to the service. Light shading only behind the text (no blur).
+  2. **The squeegee sweep**: a light-blue band wipes across key words as they appear.
+  3. **Sheen** on photos, and the **instant estimate** right after the hero.
+  4. The bilingual echo under titles and the always-visible EN | FR switch.
 - **Shape:** big radii (1.5–2.25rem), pills, bento grid for services.
 - **Motion:** sweep, sheen, ticks drawing in the checklist, footer marquee; all off with reduced motion.

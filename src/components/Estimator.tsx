@@ -60,13 +60,13 @@ export default function Estimator({ compact = false, initialService }: { compact
   const freqOpts = quote.frequencies.map((f) => ({ v: f.id, l: `${t(f.label)}${f.discount ? ` −${f.discount}%` : ''}` }));
   const price = (
     <div className="on-ink relative overflow-hidden rounded-2xl bg-ink p-5 text-white" aria-live="polite">
-      <Icon name="sparkle" className="sparkle absolute -right-2 -top-2 h-16 w-16 text-lemon/25" />
+      <Icon name="sparkle" className="sparkle absolute -right-2 -top-2 h-16 w-16 text-azure/25" />
       <p className="text-xs font-semibold uppercase tracking-[.14em] text-white/60">{t(c.estimate)}</p>
       <p className="mt-1 flex items-baseline gap-2">
-        <span className="display whitespace-nowrap text-5xl text-lemon tabular-nums">{money(e.net, lang)}</span>
+        <span className="display whitespace-nowrap text-5xl text-azure tabular-nums">{money(e.net, lang)}</span>
         <span className="text-sm text-white/70">{t(c.beforeTax)} · {t(c.perVisit)}</span>
       </p>
-      <p className="mt-1 text-sm text-white/70">{money(e.total, lang)} {t(c.withTax)}{e.off > 0 && <> · <span className="font-semibold text-lemon">{t(c.save)} {money(e.off, lang)}</span></>}</p>
+      <p className="mt-1 text-sm text-white/70">{money(e.total, lang)} {t(c.withTax)}{e.off > 0 && <> · <span className="font-semibold text-azure">{t(c.save)} {money(e.off, lang)}</span></>}</p>
     </div>
   );
 
@@ -90,7 +90,7 @@ export default function Estimator({ compact = false, initialService }: { compact
         <p className="mb-4 flex items-center gap-2 text-lg font-bold" style={{ fontFamily: 'var(--font-display)', fontStretch: '115%' }}><Icon name="tag" className="h-5 w-5" />{t(ui.nav.quote)} · {lang === 'fr' ? 'en 10 secondes' : 'in 10 seconds'}</p>
         {choices}
         <div className="mt-5">{price}</div>
-        <Link to={`${to('/quote')}?${new URLSearchParams({ s: svc, bd: bed, ba: bath, f: freq })}#send`} className="btn btn-lemon mt-4 w-full">{t(c.sendTitle)}<Icon name="arrow" className="h-4 w-4" /></Link>
+        <Link to={`${to('/quote')}?${new URLSearchParams({ s: svc, bd: bed, ba: bath, f: freq })}#send`} className="btn btn-azure mt-4 w-full">{t(c.sendTitle)}<Icon name="arrow" className="h-4 w-4" /></Link>
       </div>
     );
   }

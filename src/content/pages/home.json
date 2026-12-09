@@ -31,7 +31,93 @@
     "imageAlt": {
       "en": "A cleaner wiping down a kitchen counter",
       "fr": "Une préposée essuie un comptoir de cuisine"
-    }
+    },
+    "slides": [
+      {
+        "image": "/media/photos/interior-kitchen-2.webp",
+        "alt": {
+          "en": "A bright, spotless white kitchen",
+          "fr": "Une cuisine blanche, lumineuse et impeccable"
+        },
+        "label": {
+          "en": "Kitchens that shine",
+          "fr": "Des cuisines qui brillent"
+        },
+        "service": "deep-clean"
+      },
+      {
+        "image": "/media/photos/hero-counter.webp",
+        "alt": {
+          "en": "A cleaner wiping down a kitchen counter",
+          "fr": "Une préposée essuie un comptoir de cuisine"
+        },
+        "label": {
+          "en": "Regular home cleaning",
+          "fr": "Entretien ménager régulier"
+        },
+        "service": "residential"
+      },
+      {
+        "image": "/media/photos/team-uniform-2.webp",
+        "alt": {
+          "en": "A uniformed cleaning team ready to work",
+          "fr": "Une équipe de nettoyage en uniforme, prête à travailler"
+        },
+        "label": {
+          "en": "A team that arrives ready",
+          "fr": "Une équipe qui arrive prête"
+        },
+        "service": "office"
+      },
+      {
+        "image": "/media/photos/squeegee.webp",
+        "alt": {
+          "en": "A squeegee clearing water from a window",
+          "fr": "Une raclette enlève l’eau d’une fenêtre"
+        },
+        "label": {
+          "en": "Streak-free glass",
+          "fr": "Des vitres sans traces"
+        },
+        "service": "post-construction"
+      },
+      {
+        "image": "/media/photos/airbnb-bed.webp",
+        "alt": {
+          "en": "A freshly made white bed in a bright room",
+          "fr": "Un lit blanc fraîchement fait dans une chambre lumineuse"
+        },
+        "label": {
+          "en": "Guest-ready Airbnb turnovers",
+          "fr": "Airbnb prêts pour vos invités"
+        },
+        "service": "airbnb"
+      },
+      {
+        "image": "/media/photos/res-cabinet.webp",
+        "alt": {
+          "en": "A cleaner polishing a glass cabinet",
+          "fr": "Une préposée fait briller une vitrine"
+        },
+        "label": {
+          "en": "Every corner, every surface",
+          "fr": "Chaque coin, chaque surface"
+        },
+        "service": "residential"
+      },
+      {
+        "image": "/media/photos/interior-living.webp",
+        "alt": {
+          "en": "A clean, calm living room",
+          "fr": "Un salon propre et paisible"
+        },
+        "label": {
+          "en": "Move in to a fresh start",
+          "fr": "Emménagez dans un lieu tout frais"
+        },
+        "service": "move"
+      }
+    ]
   },
   "promises": [
     {
@@ -340,5 +426,13 @@
   "ctaText": {
     "en": "Call, text or get your price online. Same-week dates are often available.",
     "fr": "Appelez, textez ou obtenez votre prix en ligne. Souvent disponible la même semaine."
+  },
+  "estimateTitle": {
+    "en": "Your price in 10 seconds",
+    "fr": "Votre prix en 10 secondes"
+  },
+  "estimateLead": {
+    "en": "No forms, no waiting: choose your service and home size and see the price right away. Send it to us in one tap.",
+    "fr": "Pas de formulaire, pas d’attente : choisissez votre service et la taille du logement pour voir le prix tout de suite. Envoyez-le-nous d’un geste."
   }
 }

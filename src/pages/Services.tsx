@@ -23,7 +23,7 @@ export function Services() {
         <div role="tablist" className="mt-10 flex flex-wrap gap-2">
           {groups.map(([id, label]) => (
             <button key={id} role="tab" type="button" aria-selected={grp === id} onClick={() => setGrp(id)}
-              className={`rounded-full px-5 py-2.5 text-sm font-semibold transition-colors ${grp === id ? 'bg-lemon text-ink' : 'bg-white/10 text-white hover:bg-white/20'}`}>{t(label)}</button>
+              className={`rounded-full px-5 py-2.5 text-sm font-semibold transition-colors ${grp === id ? 'bg-azure text-ink' : 'bg-white/10 text-white hover:bg-white/20'}`}>{t(label)}</button>
           ))}
         </div>
       </PageHero>
@@ -36,12 +36,12 @@ export function Services() {
                   <Photo src={x.image} alt="" sizes="(min-width:768px) 40vw, 100vw" className="h-full min-h-60 w-full object-cover transition-transform duration-[1.2s] group-hover:scale-105" />
                 </div>
                 <div className="flex flex-col justify-center p-7 sm:p-10 md:col-span-7">
-                  <p className="flex items-center gap-3 text-sm font-semibold"><span className="rounded-full bg-lemon px-3 py-1">{t(ui.c.from)} {price(x.from, lang)}</span><span className="text-slate">{t(s.groups[x.category as keyof typeof s.groups])}</span></p>
+                  <p className="flex items-center gap-3 text-sm font-semibold"><span className="rounded-full bg-azure px-3 py-1">{t(ui.c.from)} {price(x.from, lang)}</span><span className="text-slate">{t(s.groups[x.category as keyof typeof s.groups])}</span></p>
                   <h2 className="mt-4 text-3xl font-extrabold sm:text-4xl">{t(x.title)}</h2>
                   <p className="mt-1 text-sm text-slate" lang={other}>{o(x.title)}</p>
                   <p className="mt-4 text-lg text-slate">{t(x.heroSub)}</p>
                   <ul className="mt-5 grid gap-2 sm:grid-cols-2">
-                    {x.includes.slice(0, 4).map((inc, j) => <li key={j} className="flex gap-2 text-sm"><Icon name="check" className="mt-0.5 h-4 w-4 shrink-0 text-moss" />{t(inc).split(':')[0]}</li>)}
+                    {x.includes.slice(0, 4).map((inc, j) => <li key={j} className="flex gap-2 text-sm"><Icon name="check" className="mt-0.5 h-4 w-4 shrink-0 text-marine" />{t(inc).split(':')[0]}</li>)}
                   </ul>
                   <span className="mt-6 inline-flex items-center gap-2 font-bold">{t(ui.c.learnMore)}<Icon name="arrow" className="h-4 w-4 transition-transform group-hover:translate-x-1" /></span>
                 </div>
@@ -72,11 +72,11 @@ export function Service() {
             <nav aria-label="Breadcrumb" className="text-sm text-white/60">
               <Link to={to('/')} className="hover:text-white">{t(ui.nav.home)}</Link> / <Link to={to('/services')} className="hover:text-white">{t(ui.nav.services)}</Link> / <span aria-current="page" className="text-white">{t(s.title)}</span>
             </nav>
-            <p className="mt-8 inline-block rounded-full bg-lemon px-4 py-1.5 text-sm font-bold text-ink">{t(c.from)} {price(s.from, lang)}</p>
+            <p className="mt-8 inline-block rounded-full bg-azure px-4 py-1.5 text-sm font-bold text-ink">{t(c.from)} {price(s.from, lang)}</p>
             <Title text={s.heroTitle} className="mt-5 text-[2.4rem] font-extrabold sm:text-6xl" echoClass="text-lg" />
             <p className="mt-6 max-w-xl text-lg text-white/75">{t(s.heroSub)}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link to={`${to('/quote')}?s=${s.id}`} className="btn btn-lemon">{t(c.getPrice)}<Icon name="arrow" className="h-4 w-4" /></Link>
+              <Link to={`${to('/quote')}?s=${s.id}`} className="btn btn-azure">{t(c.getPrice)}<Icon name="arrow" className="h-4 w-4" /></Link>
               <Link to={to('/book')} className="btn btn-line text-white">{t(ui.nav.book)}</Link>
             </div>
           </div>
@@ -97,7 +97,7 @@ export function Service() {
               const [head, ...rest] = t(inc).split(':');
               return (
                 <li key={i} className="flex gap-4 rounded-2xl bg-white p-5 ring-1 ring-line" data-reveal style={{ ['--d' as string]: `${i * 60}ms` }}>
-                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-lemon"><Icon name="check" className="h-4 w-4" /></span>
+                  <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-azure text-white"><Icon name="check" className="h-4 w-4" /></span>
                   <span>{rest.length ? <><strong className="block">{head}</strong><span className="text-slate">{rest.join(':').trim()}</span></> : head}</span>
                 </li>
               );
@@ -160,7 +160,7 @@ export function Quote() {
           <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {quote.factors.map((f, i) => (
               <li key={i} className="rounded-[1.5rem] bg-porcelain p-6 ring-1 ring-line" data-reveal style={{ ['--d' as string]: `${i * 80}ms` }}>
-                <span className="display text-4xl text-moss">0{i + 1}</span>
+                <span className="display text-4xl text-marine">0{i + 1}</span>
                 <h3 className="mt-3 text-xl font-extrabold">{t(f.title)}</h3>
                 <p className="mt-2 text-slate">{t(f.text)}</p>
               </li>
