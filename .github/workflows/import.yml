@@ -2,14 +2,13 @@ name: media import
 on: { push: { branches: [media-import] } }
 permissions: { contents: write }
 jobs:
-get:
-runs-on: ubuntu-latest
-steps:
-- uses: actions/checkout@v5
-- run: |
-mkdir -p raw
-while read n u; do curl -fsSL -A "Mozilla/5.0" -o "raw/$n.jpg" "$u" || echo "FAIL $n"; done < list.txt
-ls -la raw
-- run: |
-git config user.name "Jacques Mofa"; git config user.email "245858745+jacquesmofa@users.noreply.github.com"
-git add raw && git commit -qm "media" && git push
+  get:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          mkdir -p raw
+          while read n u; do curl -fsSL -A "Mozilla/5.0" -o "raw/$n.jpg" "$u" || echo "FAIL $n"; done < list.txt
+      - run: |
+          git config user.name "Jacques Mofa"; git config user.email "245858745+jacquesmofa@users.noreply.github.com"
+          git add raw && git commit -qm "media" && git push
