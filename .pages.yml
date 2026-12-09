@@ -1153,7 +1153,7 @@ content:
             fields:
               - name: "en"
                 label: "English"
-                type: "string"
+                type: "text"
               - name: "fr"
                 label: "Français (French)"
                 type: "text"
@@ -1181,6 +1181,17 @@ content:
       - name: "calendarNote"
         label: "Calendar note"
         type: "object"
+        fields:
+          - name: "en"
+            label: "English"
+            type: "string"
+          - name: "fr"
+            label: "Français (French)"
+            type: "string"
+      - name: "requestSteps"
+        label: "Request steps"
+        type: "object"
+        list: true
         fields:
           - name: "en"
             label: "English"
@@ -1305,6 +1316,9 @@ content:
           - name: "url"
             label: "Web address"
             type: "string"
+      - name: "bookingCalendarOn"
+        label: "Booking calendar on"
+        type: "boolean"
   - name: "ui"
     label: "Menu, buttons and small texts"
     type: "file"

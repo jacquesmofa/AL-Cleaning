@@ -13,7 +13,7 @@ Nothing below is shown as a placeholder: unconfirmed items are simply left out, 
 - **Prices** (residential from $120, deep $200, move $220, office $180, Airbnb $130, post-construction $250; bedroom/bathroom amounts; 15/10/5% frequency discounts).
 - **WhatsApp** on 416-817-4825 (wa.me/14168174825).
 - **Social links** (Facebook, Instagram, TikTok `…/Alcleaningpro`): confirm each account exists. X and LinkedIn were dropped.
-- **Koalendar** booking page `koalendar.com/e/al-cleaning-pro`: confirm it is the active calendar.
+- **Koalendar** booking page `koalendar.com/e/al-cleaning-pro` says "This booking page is currently unavailable" (checked 9 Dec 2026). The Book page therefore uses the request form (WhatsApp / text / email with a date). When the calendar works again, set `bookingCalendarOn` to true in `src/content/site.json`.
 
 ## Wanted
 - A real logo (the site uses an "AL" lemon tile), real team/job photos, a Google Business Profile link for reviews.

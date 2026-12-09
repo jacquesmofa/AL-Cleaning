@@ -1472,7 +1472,7 @@ collections:
                   - name: "en"
                     label: "English"
                     required: false
-                    widget: "string"
+                    widget: "text"
                   - name: "fr"
                     label: "Français (French)"
                     required: false
@@ -1508,6 +1508,20 @@ collections:
             label: "Calendar note"
             required: false
             widget: "object"
+            fields:
+              - name: "en"
+                label: "English"
+                required: false
+                widget: "string"
+              - name: "fr"
+                label: "Français (French)"
+                required: false
+                widget: "string"
+          - name: "requestSteps"
+            label: "Request steps"
+            required: false
+            widget: "list"
+            summary: "{{fields.en}}"
             fields:
               - name: "en"
                 label: "English"
@@ -1667,6 +1681,10 @@ collections:
                 label: "Web address"
                 required: false
                 widget: "string"
+          - name: "bookingCalendarOn"
+            label: "Booking calendar on"
+            required: false
+            widget: "boolean"
       - name: "ui"
         label: "Menu, buttons and small texts"
         file: "src/content/ui.json"

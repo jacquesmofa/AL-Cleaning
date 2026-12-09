@@ -5,8 +5,8 @@
       "fr": "Réserver un nettoyage en ligne | AL Cleaning Pro"
     },
     "description": {
-      "en": "Pick a date and time on our live calendar and book your cleaning in Brampton or the GTA. Confirmation by email.",
-      "fr": "Choisissez une date et une heure dans notre calendrier et réservez votre nettoyage à Brampton ou dans le GTA. Confirmation par courriel."
+      "en": "Book your cleaning in Brampton or the GTA: choose the service and date, send the request by WhatsApp, text or email, and we confirm within 24 hours.",
+      "fr": "Réservez votre nettoyage à Brampton ou dans le GTA : choisissez le service et la date, envoyez la demande par WhatsApp, texto ou courriel; confirmation dans les 24 heures."
     },
     "image": "/media/photos/team-arriving.webp"
   },
@@ -20,8 +20,8 @@
       "fr": "Choisissez l’heure. Nous serons là."
     },
     "lead": {
-      "en": "Choose your service and an open slot on the live calendar. Confirmation arrives by email.",
-      "fr": "Choisissez votre service et une plage libre dans le calendrier. La confirmation arrive par courriel."
+      "en": "Choose your service, home size and preferred date, then send it in one tap. We confirm your time within 24 hours.",
+      "fr": "Choisissez votre service, la taille du logement et la date souhaitée, puis envoyez le tout d’un geste. Nous confirmons l’heure dans les 24 heures."
     }
   },
   "steps": [
@@ -45,5 +45,19 @@
   "calendarNote": {
     "en": "The calendar is provided by Koalendar and opens here on the page.",
     "fr": "Le calendrier est fourni par Koalendar et s’ouvre ici même."
-  }
+  },
+  "requestSteps": [
+    {
+      "en": "Choose the service and your date",
+      "fr": "Choisissez le service et votre date"
+    },
+    {
+      "en": "Send it by WhatsApp, text or email",
+      "fr": "Envoyez par WhatsApp, texto ou courriel"
+    },
+    {
+      "en": "We confirm your time within 24 hours",
+      "fr": "Nous confirmons l’heure dans les 24 heures"
+    }
+  ]
 }

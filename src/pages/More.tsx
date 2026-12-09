@@ -5,6 +5,7 @@ import { areas, about, faq, book, contact, services, home, site, ui } from '../l
 import Photo from '../components/Photo';
 import Icon from '../components/Icon';
 import { CtaBand, Faq, PageHero, Stars, Title, tel } from '../components/Bits';
+import Estimator from '../components/Estimator';
 import NotFound from './NotFound';
 
 export function Areas() {
@@ -167,13 +168,13 @@ export function Book() {
       <PageHero hero={book.hero} />
       <section className="wrap py-16 lg:py-24">
         <ol className="grid gap-4 sm:grid-cols-3">
-          {book.steps.map((s, i) => (
+          {(site.bookingCalendarOn ? book.steps : book.requestSteps).map((s, i) => (
             <li key={i} className="flex items-center gap-4 rounded-[1.5rem] bg-white p-6 ring-1 ring-line">
               <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-lemon font-bold">{i + 1}</span><span className="font-semibold">{t(s)}</span>
             </li>
           ))}
         </ol>
-        <div className="mt-8 overflow-hidden rounded-[2rem] bg-white ring-1 ring-line">
+        {!site.bookingCalendarOn ? <div className="mt-8"><Estimator /></div> : <div className="mt-8 overflow-hidden rounded-[2rem] bg-white ring-1 ring-line">
           {open ? (
             <iframe title={t(book.open)} src={`${site.bookingUrl}?embed=true`} className="h-[46rem] w-full" loading="lazy" />
           ) : (
@@ -184,7 +185,7 @@ export function Book() {
               <p className="text-sm">{lang === 'fr' ? 'Vous préférez parler à quelqu’un?' : 'Prefer to talk to someone?'} <a href={`tel:${site.phoneLink}`} className="font-bold underline">{tel(lang)}</a> · <Link to={to('/quote')} className="font-bold underline">{t(ui.c.getPrice)}</Link></p>
             </div>
           )}
-        </div>
+        </div>}
       </section>
     </>
   );
