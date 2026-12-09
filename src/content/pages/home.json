@@ -1,9 +1,344 @@
 {
-  "reviewsPreview": {
-    "label": "5.0 — 500+ "
+  "seo": {
+    "title": {
+      "en": "AL Cleaning Pro | House & office cleaning in Brampton and the GTA",
+      "fr": "AL Cleaning Pro | Nettoyage de maisons et de bureaux à Brampton et dans le GTA"
+    },
+    "description": {
+      "en": "Family-owned cleaning company in Brampton. Home, deep, move-out, office, Airbnb and post-construction cleaning. Instant price estimate. Call 416-817-4825.",
+      "fr": "Entreprise familiale de nettoyage à Brampton. Maisons, nettoyage en profondeur, déménagement, bureaux, Airbnb, après travaux. Estimation instantanée."
+    },
+    "image": "/media/photos/hero-counter.webp"
   },
-  "flyerPromotionalSection": {
-    "image": "https://res.cloudinary.com/jhqbtz7k/image/upload/v1785113819/AL_Cleaning_Flyer_we1lor.jpg",
-    "imageAlt": "AL Cleaning Pro Flyer"
+  "hero": {
+    "badge": {
+      "en": "Family-owned · Brampton & the GTA",
+      "fr": "Entreprise familiale · Brampton et le GTA"
+    },
+    "title1": {
+      "en": "Come home to",
+      "fr": "Rentrez dans"
+    },
+    "highlight": {
+      "en": "spotless.",
+      "fr": "un nid impeccable."
+    },
+    "lead": {
+      "en": "Reliable cleaners, professional equipment and a 24-hour re-clean promise. See your price in seconds, book in a minute.",
+      "fr": "Des nettoyeurs fiables, de l’équipement professionnel et une promesse de retouche sous 24 heures. Votre prix en quelques secondes, votre réservation en une minute."
+    },
+    "image": "/media/photos/hero-counter.webp",
+    "imageAlt": {
+      "en": "A cleaner wiping down a kitchen counter",
+      "fr": "Une préposée essuie un comptoir de cuisine"
+    }
+  },
+  "promises": [
+    {
+      "title": {
+        "en": "Insured & bonded",
+        "fr": "Assurés et cautionnés"
+      },
+      "text": {
+        "en": "Vetted, trained cleaners in your home.",
+        "fr": "Des nettoyeurs vérifiés et formés chez vous."
+      }
+    },
+    {
+      "title": {
+        "en": "24-hour re-clean",
+        "fr": "Retouche sous 24 h"
+      },
+      "text": {
+        "en": "Not happy with an area? We come back for free.",
+        "fr": "Une zone vous déçoit? Nous revenons gratuitement."
+      }
+    },
+    {
+      "title": {
+        "en": "No hidden fees",
+        "fr": "Aucuns frais cachés"
+      },
+      "text": {
+        "en": "You know the price before we start.",
+        "fr": "Vous connaissez le prix avant que l’on commence."
+      }
+    },
+    {
+      "title": {
+        "en": "Eco-friendly products",
+        "fr": "Produits écologiques"
+      },
+      "text": {
+        "en": "Safe for kids, pets and the planet.",
+        "fr": "Sans danger pour les enfants, les animaux et la planète."
+      }
+    }
+  ],
+  "servicesTitle": {
+    "en": "What we clean",
+    "fr": "Ce que nous nettoyons"
+  },
+  "servicesLead": {
+    "en": "Pick a service to see exactly what is included and what it costs.",
+    "fr": "Choisissez un service pour voir exactement ce qui est inclus et ce qu’il coûte."
+  },
+  "checklistTitle": {
+    "en": "Room by room, nothing skipped",
+    "fr": "Pièce par pièce, rien n’est oublié"
+  },
+  "checklistLead": {
+    "en": "A standard home clean covers all of this. Deep and move-out cleans go further: inside appliances, baseboards, grout and more.",
+    "fr": "Un nettoyage standard couvre tout ceci. Le nettoyage en profondeur et de déménagement va plus loin : intérieur des électroménagers, plinthes, joints et plus."
+  },
+  "checklist": [
+    {
+      "room": {
+        "en": "Kitchen",
+        "fr": "Cuisine"
+      },
+      "image": "/media/photos/interior-kitchen.webp",
+      "items": [
+        {
+          "en": "Countertops and backsplash",
+          "fr": "Comptoirs et dosseret"
+        },
+        {
+          "en": "Sink and faucet polished",
+          "fr": "Évier et robinet polis"
+        },
+        {
+          "en": "Appliance exteriors",
+          "fr": "Extérieur des électroménagers"
+        },
+        {
+          "en": "Cabinet fronts",
+          "fr": "Façades des armoires"
+        },
+        {
+          "en": "Floors vacuumed and mopped",
+          "fr": "Planchers aspirés et lavés"
+        },
+        {
+          "en": "Trash taken out",
+          "fr": "Poubelles vidées"
+        }
+      ]
+    },
+    {
+      "room": {
+        "en": "Bathrooms",
+        "fr": "Salles de bain"
+      },
+      "image": "/media/photos/kitchen-sink.webp",
+      "items": [
+        {
+          "en": "Toilet cleaned and sanitized",
+          "fr": "Toilette nettoyée et désinfectée"
+        },
+        {
+          "en": "Shower and tub scrubbed",
+          "fr": "Douche et baignoire récurées"
+        },
+        {
+          "en": "Vanity and sink",
+          "fr": "Meuble-lavabo et évier"
+        },
+        {
+          "en": "Mirrors streak-free",
+          "fr": "Miroirs sans traces"
+        },
+        {
+          "en": "Floors sanitized",
+          "fr": "Planchers désinfectés"
+        },
+        {
+          "en": "Towels folded",
+          "fr": "Serviettes pliées"
+        }
+      ]
+    },
+    {
+      "room": {
+        "en": "Living areas",
+        "fr": "Pièces de vie"
+      },
+      "image": "/media/photos/interior-living.webp",
+      "items": [
+        {
+          "en": "Dusting of all surfaces",
+          "fr": "Dépoussiérage de toutes les surfaces"
+        },
+        {
+          "en": "Carpets vacuumed",
+          "fr": "Tapis aspirés"
+        },
+        {
+          "en": "Hard floors mopped",
+          "fr": "Planchers lavés"
+        },
+        {
+          "en": "Light switches and handles",
+          "fr": "Interrupteurs et poignées"
+        },
+        {
+          "en": "Baseboards wiped",
+          "fr": "Plinthes essuyées"
+        },
+        {
+          "en": "Cushions straightened",
+          "fr": "Coussins replacés"
+        }
+      ]
+    },
+    {
+      "room": {
+        "en": "Bedrooms",
+        "fr": "Chambres"
+      },
+      "image": "/media/photos/airbnb-bed-2.webp",
+      "items": [
+        {
+          "en": "Beds made",
+          "fr": "Lits faits"
+        },
+        {
+          "en": "Surfaces dusted",
+          "fr": "Surfaces dépoussiérées"
+        },
+        {
+          "en": "Mirrors cleaned",
+          "fr": "Miroirs nettoyés"
+        },
+        {
+          "en": "Floors vacuumed and mopped",
+          "fr": "Planchers aspirés et lavés"
+        },
+        {
+          "en": "General tidying",
+          "fr": "Rangement général"
+        },
+        {
+          "en": "Trash emptied",
+          "fr": "Corbeilles vidées"
+        }
+      ]
+    }
+  ],
+  "processTitle": {
+    "en": "Booked in a minute. Clean in a day.",
+    "fr": "Réservé en une minute. Propre en une journée."
+  },
+  "process": [
+    {
+      "title": {
+        "en": "Get Your Quote",
+        "fr": "Obtenez Votre Devis"
+      },
+      "text": {
+        "en": "Tell us about your home and schedule. We provide a transparent price instantly.",
+        "fr": "Parlez-nous de votre maison et de votre horaire. Prix transparent instantané."
+      }
+    },
+    {
+      "title": {
+        "en": "Schedule Your Clean",
+        "fr": "Planifiez le Nettoyage"
+      },
+      "text": {
+        "en": "Pick a date and time that works for you. Same-week dates are often available.",
+        "fr": "Choisissez une date. Souvent disponible la même semaine."
+      }
+    },
+    {
+      "title": {
+        "en": "We Clean, You Relax",
+        "fr": "On Nettoie, Vous Relaxez"
+      },
+      "text": {
+        "en": "Our team arrives on time, fully equipped, and handles everything.",
+        "fr": "Notre équipe arrive à l'heure, entièrement équipée."
+      }
+    },
+    {
+      "title": {
+        "en": "Walkthrough & Feedback",
+        "fr": "Inspection et Retour"
+      },
+      "text": {
+        "en": "We do a final inspection to ensure every detail is perfect.",
+        "fr": "Inspection finale pour s'assurer que tout est parfait."
+      }
+    }
+  ],
+  "whyTitle": {
+    "en": "Why families choose a family business",
+    "fr": "Pourquoi les familles choisissent une entreprise familiale"
+  },
+  "why": [
+    {
+      "title": {
+        "en": "A family business",
+        "fr": "Une entreprise familiale"
+      },
+      "text": {
+        "en": "Our reputation in the community is everything to us, so we treat every home like our own.",
+        "fr": "Notre réputation dans la communauté est primordiale : nous traitons chaque maison comme la nôtre."
+      }
+    },
+    {
+      "title": {
+        "en": "The owner checks the work",
+        "fr": "Le propriétaire vérifie le travail"
+      },
+      "text": {
+        "en": "Unlike large franchises, the family personally oversees major jobs and inspects the quality.",
+        "fr": "Contrairement aux grandes franchises, la famille supervise elle-même les gros travaux et inspecte la qualité."
+      }
+    },
+    {
+      "title": {
+        "en": "Flexible hours",
+        "fr": "Horaire flexible"
+      },
+      "text": {
+        "en": "Evenings, weekends and same-week dates when available. We work around your life.",
+        "fr": "Soirs, fins de semaine et dates la même semaine selon les disponibilités. Nous nous adaptons à vous."
+      }
+    },
+    {
+      "title": {
+        "en": "We bring everything",
+        "fr": "Nous apportons tout"
+      },
+      "text": {
+        "en": "Professional equipment and eco-friendly products. You only provide water and electricity.",
+        "fr": "Équipement professionnel et produits écologiques. Vous fournissez seulement l’eau et l’électricité."
+      }
+    }
+  ],
+  "review": {
+    "text": {
+      "en": "We hired AL CLEANING PRO for a move-out cleaning, and they did an outstanding job. The team was punctual, professional, and paid close attention to every detail. The entire house was spotless, including the kitchen appliances, bathrooms, floors, and baseboards.",
+      "fr": "Nous avons engagé AL CLEANING PRO pour un nettoyage de déménagement, et ils ont fait un travail exceptionnel. L’équipe était ponctuelle, professionnelle et a porté une attention particulière à chaque détail. Toute la maison était impeccable, y compris les électroménagers, les salles de bain, les planchers et les plinthes."
+    },
+    "name": "OA (Orenda Automation Tech)",
+    "place": "Markham, ON",
+    "service": {
+      "en": "Move-out cleaning",
+      "fr": "Nettoyage de déménagement"
+    }
+  },
+  "areasTitle": {
+    "en": "Across Brampton and the GTA",
+    "fr": "Partout à Brampton et dans le GTA"
+  },
+  "ctaTitle": {
+    "en": "Ready for a spotless space?",
+    "fr": "Prêt pour un espace impeccable?"
+  },
+  "ctaText": {
+    "en": "Call, text or get your price online. Same-week dates are often available.",
+    "fr": "Appelez, textez ou obtenez votre prix en ligne. Souvent disponible la même semaine."
   }
 }

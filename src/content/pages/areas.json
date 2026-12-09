@@ -1,6 +1,263 @@
 {
-  "map": {
-    "title": "AL Cleaning Pro Service Areas in the GTA",
-    "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11548.752105773754!2d-79.7624177!3d43.7315479!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b1592e22fbb5b%3A0x7cbcb9f9bc4b27b5!2sBrampton%2C%20ON!5e0!3m2!1sen!2sca!4v1690000000000!5m2!1sen!2sca"
-  }
+  "seo": {
+    "title": {
+      "en": "Service areas: Brampton, Mississauga, Toronto & GTA | AL Cleaning Pro",
+      "fr": "Zones desservies : Brampton, Mississauga, Toronto et GTA | AL Cleaning Pro"
+    },
+    "description": {
+      "en": "Based in Brampton, AL Cleaning Pro cleans homes and offices in Mississauga, Toronto, Vaughan, Caledon, Milton, Georgetown and across the GTA.",
+      "fr": "Basée à Brampton, AL Cleaning Pro nettoie maisons et bureaux à Mississauga, Toronto, Vaughan, Caledon, Milton, Georgetown et dans tout le GTA."
+    },
+    "image": "/media/photos/city-aerial.webp"
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Service areas",
+      "fr": "Zones desservies"
+    },
+    "title": {
+      "en": "Based in Brampton. Cleaning across the GTA.",
+      "fr": "Basés à Brampton. Partout dans le GTA."
+    },
+    "lead": {
+      "en": "Our mobile teams come to you with everything they need. Find your city to see the neighbourhoods we cover.",
+      "fr": "Nos équipes mobiles viennent chez vous avec tout le nécessaire. Trouvez votre ville pour voir les quartiers desservis."
+    }
+  },
+  "notListed": {
+    "en": "Not on the list? Call or text us: we often travel further for larger jobs.",
+    "fr": "Votre ville n’est pas listée? Appelez-nous ou textez-nous : nous nous déplaçons souvent plus loin pour les gros travaux."
+  },
+  "items": [
+    {
+      "id": "brampton",
+      "name": "Brampton",
+      "home": true,
+      "image": "/media/photos/team-arriving.webp",
+      "title": {
+        "en": "Home Cleaning Services in Brampton, ON",
+        "fr": "Services de Nettoyage à Brampton, ON"
+      },
+      "text": {
+        "en": "AL Cleaning Pro is headquartered in Brampton, providing comprehensive home and office cleaning services across all Brampton neighborhoods including Downtown Brampton, Bramalea, Heart Lake, Mount Pleasant, Springdale, and Fletcher's Creek.",
+        "fr": "AL Cleaning Pro a son siège à Brampton et offre des services complets de nettoyage résidentiel et de bureau dans tous les quartiers de Brampton, y compris Downtown Brampton, Bramalea, Heart Lake, Mount Pleasant, Springdale et Fletcher's Creek."
+      },
+      "neighborhoods": [
+        "Downtown Brampton",
+        "Bramalea",
+        "Heart Lake",
+        "Mount Pleasant",
+        "Springdale",
+        "Fletcher's Creek",
+        "Castlemore",
+        "Gore Meadows"
+      ],
+      "neighborhoodsFr": [
+        "Centre-ville de Brampton",
+        "Bramalea",
+        "Heart Lake",
+        "Mount Pleasant",
+        "Springdale",
+        "Fletcher's Creek",
+        "Castlemore",
+        "Gore Meadows"
+      ]
+    },
+    {
+      "id": "mississauga",
+      "name": "Mississauga",
+      "home": false,
+      "image": "/media/photos/city-mississauga.webp",
+      "title": {
+        "en": "Professional Cleaning Services in Mississauga, ON",
+        "fr": "Services de Nettoyage Professionnels à Mississauga, ON"
+      },
+      "text": {
+        "en": "AL Cleaning Pro provides residential and office cleaning services across Mississauga, including Square One, Port Credit, Streetsville, Erin Mills, Meadowvale, and Clarkson.",
+        "fr": "AL Cleaning Pro fournit des services de nettoyage résidentiel et de bureau à Mississauga, incluant Square One, Port Credit, Streetsville, Erin Mills, Meadowvale et Clarkson."
+      },
+      "neighborhoods": [
+        "Square One",
+        "Port Credit",
+        "Streetsville",
+        "Erin Mills",
+        "Meadowvale",
+        "Clarkson",
+        "Cooksville",
+        "Malton"
+      ],
+      "neighborhoodsFr": [
+        "Square One",
+        "Port Credit",
+        "Streetsville",
+        "Erin Mills",
+        "Meadowvale",
+        "Clarkson",
+        "Cooksville",
+        "Malton"
+      ]
+    },
+    {
+      "id": "toronto",
+      "name": "Toronto",
+      "home": false,
+      "image": "/media/photos/city-street.webp",
+      "title": {
+        "en": "Reliable Cleaning Services in Toronto & the GTA",
+        "fr": "Services de Nettoyage Fiables à Toronto et GTA"
+      },
+      "text": {
+        "en": "AL Cleaning Pro serves Downtown Toronto and the GTA with reliable home cleaning, office cleaning, and specialty cleaning services. Our mobile teams cover Etobicoke, North York, Scarborough, and the downtown core.",
+        "fr": "AL Cleaning Pro dessert le centre-ville de Toronto et le GTA avec des services fiables de nettoyage résidentiel, de bureau et spécialisé. Nos équipes mobiles couvrent Etobicoke, North York, Scarborough et le centre-ville."
+      },
+      "neighborhoods": [
+        "Downtown Core",
+        "Etobicoke",
+        "North York",
+        "Scarborough",
+        "East York",
+        "York",
+        "Midtown",
+        "Forest Hill"
+      ],
+      "neighborhoodsFr": [
+        "Centre-ville",
+        "Etobicoke",
+        "North York",
+        "Scarborough",
+        "East York",
+        "York",
+        "Midtown",
+        "Forest Hill"
+      ]
+    },
+    {
+      "id": "vaughan",
+      "name": "Vaughan",
+      "home": false,
+      "image": "/media/photos/interior-open.webp",
+      "title": {
+        "en": "Home Cleaning in Vaughan, ON",
+        "fr": "Nettoyage Domiciliaire à Vaughan, ON"
+      },
+      "text": {
+        "en": "AL Cleaning Pro delivers home and office cleaning in Vaughan, serving Woodbridge, Maple, Kleinburg, Concord, and Thornhill with reliable, insured, and satisfaction-guaranteed service.",
+        "fr": "AL Cleaning Pro offre des services de nettoyage résidentiel et de bureau à Vaughan, desservant Woodbridge, Maple, Kleinburg, Concord et Thornhill."
+      },
+      "neighborhoods": [
+        "Woodbridge",
+        "Maple",
+        "Kleinburg",
+        "Concord",
+        "Thornhill",
+        "Vellore",
+        "Sonoma Heights"
+      ],
+      "neighborhoodsFr": [
+        "Woodbridge",
+        "Maple",
+        "Kleinburg",
+        "Concord",
+        "Thornhill",
+        "Vellore",
+        "Sonoma Heights"
+      ]
+    },
+    {
+      "id": "caledon",
+      "name": "Caledon",
+      "home": false,
+      "image": "/media/photos/city-aerial.webp",
+      "title": {
+        "en": "Estate & Residential Cleaning in Caledon, ON",
+        "fr": "Nettoyage Résidentiel et de Propriétés à Caledon, ON"
+      },
+      "text": {
+        "en": "AL Cleaning Pro serves Caledon and surrounding areas including Bolton, Palgrave, Caledon East, and rural estate properties with specialized estate and residential cleaning services.",
+        "fr": "AL Cleaning Pro dessert Caledon et les environs, y compris Bolton, Palgrave, Caledon East et les propriétés rurales avec des services de nettoyage spécialisés."
+      },
+      "neighborhoods": [
+        "Bolton",
+        "Palgrave",
+        "Caledon East",
+        "Caledon Village",
+        "Inglewood",
+        "Mono Mills",
+        "Alton"
+      ],
+      "neighborhoodsFr": [
+        "Bolton",
+        "Palgrave",
+        "Caledon East",
+        "Caledon Village",
+        "Inglewood",
+        "Mono Mills",
+        "Alton"
+      ]
+    },
+    {
+      "id": "milton",
+      "name": "Milton",
+      "home": false,
+      "image": "/media/photos/interior-living.webp",
+      "title": {
+        "en": "Fast & Reliable Cleaning in Milton, ON",
+        "fr": "Nettoyage Rapide et Fiable à Milton, ON"
+      },
+      "text": {
+        "en": "AL Cleaning Pro provides fast, reliable cleaning in Milton — covering the entire town including Milton Heights, Campbellville, and all new residential developments.",
+        "fr": "AL Cleaning Pro fournit un nettoyage rapide et fiable à Milton — couvrant toute la ville, y compris Milton Heights, Campbellville et tous les nouveaux développements résidentiels."
+      },
+      "neighborhoods": [
+        "Milton Heights",
+        "Campbellville",
+        "Old Milton",
+        "Dempsey",
+        "Timberlea",
+        "Willmott",
+        "Coates"
+      ],
+      "neighborhoodsFr": [
+        "Milton Heights",
+        "Campbellville",
+        "Old Milton",
+        "Dempsey",
+        "Timberlea",
+        "Willmott",
+        "Coates"
+      ]
+    },
+    {
+      "id": "georgetown",
+      "name": "Georgetown",
+      "home": false,
+      "image": "/media/photos/interior-kitchen-2.webp",
+      "title": {
+        "en": "Trusted Cleaning Services in Georgetown & Halton Hills",
+        "fr": "Services de Nettoyage à Georgetown et Halton Hills"
+      },
+      "text": {
+        "en": "AL Cleaning Pro offers trusted cleaning services in Georgetown and Halton Hills, covering residential neighborhoods and commercial properties with our professional mobile cleaning teams.",
+        "fr": "AL Cleaning Pro offre des services de nettoyage de confiance à Georgetown et Halton Hills, couvrant les quartiers résidentiels et les propriétés commerciales."
+      },
+      "neighborhoods": [
+        "Georgetown South",
+        "Georgetown North",
+        "Glen Williams",
+        "Acton",
+        "Norval",
+        "Silver Creek",
+        "Limehouse"
+      ],
+      "neighborhoodsFr": [
+        "Georgetown Sud",
+        "Georgetown Nord",
+        "Glen Williams",
+        "Acton",
+        "Norval",
+        "Silver Creek",
+        "Limehouse"
+      ]
+    }
+  ]
 }

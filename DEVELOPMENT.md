@@ -16,40 +16,19 @@ Family-owned home cleaning in Brampton and the GTA (residential, deep, move-in/o
 - Studio stack (zero recurring cost): client's own host via GitHub Actions FTP deploy; Cloudflare free in front; images in Cloudinary or the repo; video on YouTube or Mux (store the public Playback ID, never the Asset ID); forms via Web3Forms; editing via Pages CMS + Sveltia at `/admin`. No Vercel Hobby or Netlify for client sites.
 - Commits and pull requests: author is Jacques Mofa <245858745+jacquesmofa@users.noreply.github.com>. No co-author, session or tool attribution lines in commit messages or pull request descriptions (owner decision, 28 Nov 2026).
 
-## Stack and build
-- Originally a Readdy export: Vite + React + TypeScript + Tailwind + React Router, i18next installed.
-- Install and build: `npm ci && npm run build` (`vite build && node scripts/social-pages.mjs`) → output in `dist/`.
-- Dev preview: `npm run dev`.
-- Routes: `/`, `/about`, `/areas`, `/areas/:cityId`, `/contact`, `/quote`, `/reviews`, `/services`, `/services/:serviceId`.
+## Redesign (9 Dec 2026): what the site is now
+- Rebuilt from scratch (nothing left from the Readdy export): Vite 8 + React 19 + TypeScript + Tailwind 4 + React Router 7. No i18next, no Stripe, no Firebase/Supabase.
+- **Two languages, two addresses**: English at `/services`, French at `/fr/services` (every page). `src/lib/i18n.tsx` (`useLang()`: `t()`, `o()` other language, `to()` links). Every text in `src/content/**` is `{ "en": "...", "fr": "..." }`.
+- EN | FR switch: header (every page), mobile action bar (fixed at the bottom on phones, with Call / WhatsApp / Get my price), mobile menu and footer. It keeps the page and the estimate choices. French browsers get a "Ce site est aussi en français" bar (never a forced redirect).
+- Pages (21 × 2 languages): `/`, `/services`, `/services/<id>` (6), `/quote` (instant estimate), `/areas`, `/areas/<city>` (7), `/about`, `/faq`, `/book` (Koalendar calendar, loaded only when the visitor opens it), `/contact`. Old `/reviews` → 301 to `/about`.
+- **Instant estimate** (`src/components/Estimator.tsx`, maths in `estimate()` in `src/lib/content.ts`): service starting price + bedroom + bathroom amounts − frequency discount, HST 13% shown. Numbers come from `pages/services.json` (`from`) and `pages/quote.json`. The request is sent by WhatsApp, text message or email, pre-filled (no form service needed, nothing stored).
+- **Prerendered**: `npm run build` = client build + SSR build of `src/entry-server.tsx` + `scripts/prerender.mjs` → real HTML for all 42 pages + `404.html`, with titles, descriptions, canonical, hreflang en-CA/fr-CA, Open Graph, JSON-LD (LocalBusiness/HouseCleaningService with offer catalogue, Service + FAQPage on service pages, FAQPage on /faq, BreadcrumbList), `sitemap.xml`, `robots.txt`.
+- `public/.htaccess`: per-page files, real 404 status, media cached a week.
+- Photos: `public/media/photos/<name>.webp` (1600 px) + `-sm.webp` (640 px), free Pexels stock; sizes in `src/lib/photo-sizes.json`. All Readdy/AI pictures and the fake "our work" gallery are gone. Icons and share card (`public/media/share.jpg`) use the "AL" lemon tile until a real logo exists.
+- Fonts: Archivo Variable (width axis, expanded uppercase headlines) + Onest, self-hosted.
 
 ## Deploy
-- No passwords, no FTP (17 Nov 2026). `.github/workflows/deploy.yml`: push to `main` → `npm ci && npm run build` → the built site (`dist/`) is saved to the `live` branch → Hostinger pulls that branch (hPanel > alcleaningpro.ca > Advanced > Git, branch `live`, Auto deployment webhook) → the workflow checks alcleaningpro.ca shows the new build.
-- Never edit the `live` branch by hand: it is rewritten on every publish. `public/.htaccess` carries the server rules (https, clean addresses, per-page files, SPA fallback, caching). If Hostinger misses a publish, the workflow nudges it up to twice (empty commit on `live`).
+- Push to `main` → `npm ci && npm run build` → `dist/` saved to the `live` branch → Hostinger pulls it (hPanel > alcleaningpro.ca > Advanced > Git, Auto deployment) → the workflow checks the live site. Never edit `live` by hand.
 
-## Where things live
-- Pages: `src/pages/<page>/` (one folder per page, sections in `components/`). Routes: `src/router/`.
-- Text, images and links are mostly hard-coded inside the page components (`src/pages/<page>/components/*.tsx`) and in `src/mocks/`.
-- Next studio step for this site: move client-facing content into `src/content/*.json` and wire up both editors (Pages CMS + Sveltia at `/admin`), exactly like `jacquesmofa/CAWAP` (see its DEVELOPMENT.md and `scripts/studio-tools/` for `extract.mjs`, `snapshot.mjs`, `compare.mjs`). Verify with before/after snapshots that visitors see no change.
-
-## Known issues (found 10 Nov 2026)
-- 29 Readdy AI placeholder image URLs (`readdy.ai/api/search-image`) are still in the code. Replace them with real photos and track the rest in `PLACEHOLDERS.md`.
-- Some forms post to Readdy's form service (`readdy.ai/api/form`). Move them to Web3Forms with the client's email (studio standard) and test that a message actually arrives.
-- Stripe/checkout code exists: check whether it is actually connected before telling anyone that payments work.
-- Build output is `dist/` here (not `out/`).
-- Design overlap with other clients: Blue + green is the default 'cleaning company' look; Sparkle Empire (another cleaning client) uses blue + teal. These two must look clearly different.
-
-- 17 Nov 2026: Hostinger (hPanel > alcleaningpro.ca > Advanced > Git) is connected to the `live` branch with Auto-deployment on. First automatic publish verified the same day.
-
-## SEO and icons (17 Nov 2026)
-- `src/content/seo.json`: title and description for all 20 addresses (7 pages, 6 services, 7 cities). `SeoSync.tsx` applies it in the browser; `scripts/social-pages.mjs` writes one HTML file per address plus `sitemap.xml`. New service or city: add its line to `seo.json`.
-- Icons (`public/favicon.ico`, `icon-*.png`, `apple-touch-icon.png`) and share picture (`public/media/share.jpg`) are an "AL" monogram in the site's blue: replace when the real logo arrives.
-- The unverified "5.0 / 500 reviews" rating was removed from the structured data in `index.html`. The same claim is still visible on the pages: see `PLACEHOLDERS.md` (ask the client).
-
-## Editors (17 Nov 2026)
-- Pages CMS (`.pages.yml`) and Sveltia (`public/admin/`, https://alcleaningpro.ca/admin/). BOTH GENERATED: `npm run cms:config` + `scripts/cms-registry.mjs`; `npm run cms:check`. Sveltia sign-in: "Sign In Using Access Token" (or use Pages CMS).
-- Everything is editable (17 Nov 2026):
-  - `src/content/text/NN-<section>.json`: all wording, one file per site section, each with `en` and `fr` (loaded by `src/i18n/local/index.ts`; the old `translation.ts` files are gone).
-  - `src/content/data/*.json`: services, reviews, cities, prices, contact, social links, menu, service pictures (lists are under `items`; `src/mocks/home.ts` only loads them).
-  - `src/content/pages/*.json`: pictures, maps and form texts that were inside components.
-- Before/after: all 21 addresses identical in English; 8 pages checked identical in French.
-- Rule from now on: no new hard-coded text, pictures or links in components. Tools: `scripts/studio-tools/`.
+## Editors
+- Pages CMS (`.pages.yml`) and Sveltia (`/admin/`). Generated: `npm run cms:config` from the JSON + `scripts/cms-registry.mjs`. Never edit by hand.

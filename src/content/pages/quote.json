@@ -1,0 +1,175 @@
+{
+  "seo": {
+    "title": {
+      "en": "Instant cleaning price estimate | AL Cleaning Pro",
+      "fr": "Estimation instantanée du prix de nettoyage | AL Cleaning Pro"
+    },
+    "description": {
+      "en": "See your cleaning price in seconds: choose the service, bedrooms, bathrooms and frequency. Weekly 15% off, bi-weekly 10%, monthly 5%.",
+      "fr": "Voyez votre prix en quelques secondes : service, chambres, salles de bain et fréquence. Hebdomadaire −15 %, aux deux semaines −10 %, mensuel −5 %."
+    },
+    "image": "/media/photos/squeegee.webp"
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Prices & quote",
+      "fr": "Prix et devis"
+    },
+    "title": {
+      "en": "Your price, before we start.",
+      "fr": "Votre prix, avant de commencer."
+    },
+    "lead": {
+      "en": "Choose your service and home size: the estimate updates as you go. Send it to us in one tap and we confirm within 24 hours.",
+      "fr": "Choisissez votre service et la taille de votre logement : l’estimation se met à jour au fur et à mesure. Envoyez-la-nous d’un geste et nous confirmons dans les 24 heures."
+    }
+  },
+  "bedrooms": [
+    {
+      "value": "studio",
+      "labelKey": "Studio",
+      "adder": 0
+    },
+    {
+      "value": "1",
+      "labelKey": "1",
+      "adder": 20
+    },
+    {
+      "value": "2",
+      "labelKey": "2",
+      "adder": 40
+    },
+    {
+      "value": "3",
+      "labelKey": "3",
+      "adder": 60
+    },
+    {
+      "value": "4",
+      "labelKey": "4",
+      "adder": 80
+    },
+    {
+      "value": "5+",
+      "labelKey": "5+",
+      "adder": 110
+    }
+  ],
+  "bathrooms": [
+    {
+      "value": "1",
+      "labelKey": "1",
+      "adder": 0
+    },
+    {
+      "value": "1.5",
+      "labelKey": "1.5",
+      "adder": 20
+    },
+    {
+      "value": "2",
+      "labelKey": "2",
+      "adder": 40
+    },
+    {
+      "value": "2.5",
+      "labelKey": "2.5",
+      "adder": 60
+    },
+    {
+      "value": "3",
+      "labelKey": "3",
+      "adder": 80
+    },
+    {
+      "value": "4+",
+      "labelKey": "4+",
+      "adder": 120
+    }
+  ],
+  "frequencies": [
+    {
+      "id": "one-time",
+      "discount": 0,
+      "label": {
+        "en": "One-time",
+        "fr": "Une fois"
+      }
+    },
+    {
+      "id": "monthly",
+      "discount": 5,
+      "label": {
+        "en": "Monthly",
+        "fr": "Mensuel"
+      }
+    },
+    {
+      "id": "bi-weekly",
+      "discount": 10,
+      "label": {
+        "en": "Every 2 weeks",
+        "fr": "Aux 2 semaines"
+      }
+    },
+    {
+      "id": "weekly",
+      "discount": 15,
+      "label": {
+        "en": "Weekly",
+        "fr": "Hebdomadaire"
+      }
+    }
+  ],
+  "note": {
+    "en": "This is an estimate before tax for a typical home. Very large homes, heavy soiling, pets or extras can change the final price: we always confirm it with you before the clean.",
+    "fr": "Il s’agit d’une estimation avant taxes pour un logement typique. Une très grande maison, une saleté importante, des animaux ou des extras peuvent changer le prix final : nous le confirmons toujours avec vous avant le nettoyage."
+  },
+  "factorsTitle": {
+    "en": "What changes the price",
+    "fr": "Ce qui influence le prix"
+  },
+  "factors": [
+    {
+      "title": {
+        "en": "The service",
+        "fr": "Le service"
+      },
+      "text": {
+        "en": "A deep or move-out clean takes longer than a regular visit.",
+        "fr": "Un nettoyage en profondeur ou de déménagement prend plus de temps qu’une visite régulière."
+      }
+    },
+    {
+      "title": {
+        "en": "Bedrooms & bathrooms",
+        "fr": "Chambres et salles de bain"
+      },
+      "text": {
+        "en": "Each room adds a set amount, shown in the estimate.",
+        "fr": "Chaque pièce ajoute un montant fixe, affiché dans l’estimation."
+      }
+    },
+    {
+      "title": {
+        "en": "How often",
+        "fr": "La fréquence"
+      },
+      "text": {
+        "en": "Weekly saves 15%, every two weeks 10%, monthly 5%.",
+        "fr": "Hebdomadaire : −15 %, aux deux semaines : −10 %, mensuel : −5 %."
+      }
+    },
+    {
+      "title": {
+        "en": "Condition",
+        "fr": "L’état des lieux"
+      },
+      "text": {
+        "en": "Heavy build-up or post-renovation dust may need extra time.",
+        "fr": "Une accumulation importante ou la poussière de rénovation peuvent demander plus de temps."
+      }
+    }
+  ]
+}

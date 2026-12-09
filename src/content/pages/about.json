@@ -1,9 +1,104 @@
 {
-  "hero": {
-    "image": "https://readdy.ai/api/search-image?query=Warm%20family-owned%20cleaning%20business%20team%20standing%20together%20in%20a%20bright%20modern%20home%20interior%2C%20smiling%20friendly%20professional%20cleaners%20in%20uniform%2C%20natural%20light%2C%20genuine%20authentic%20atmosphere%2C%20editorial%20portrait%20photography%2C%20soft%20warm%20tones%2C%20clean%20aesthetic%2C%20community%20trust%20feeling&width=1600&height=800&seq=about-hero-v2&orientation=landscape",
-    "imageAlt": "AL Cleaning Pro family team"
+  "seo": {
+    "title": {
+      "en": "About us: a family cleaning business in Brampton | AL Cleaning Pro",
+      "fr": "À propos : une entreprise familiale de nettoyage à Brampton | AL Cleaning Pro"
+    },
+    "description": {
+      "en": "AL Cleaning Pro is a family-owned cleaning company founded in Brampton, Ontario: vetted cleaners, eco-friendly products and a 24-hour re-clean promise.",
+      "fr": "AL Cleaning Pro est une entreprise familiale de nettoyage fondée à Brampton : nettoyeurs vérifiés, produits écologiques et retouche sous 24 heures."
+    },
+    "image": "/media/photos/team-uniform-2.webp"
   },
-  "cta": {
-    "phoneLink": "tel:+14168174825"
-  }
+  "hero": {
+    "eyebrow": {
+      "en": "About us",
+      "fr": "À propos"
+    },
+    "title": {
+      "en": "A family business that cleans like family lives here.",
+      "fr": "Une entreprise familiale qui nettoie comme si la famille vivait ici."
+    },
+    "lead": {
+      "en": "Founded in Brampton, Ontario, with a simple mission: honest, reliable and thorough cleaning that families across the GTA can trust.",
+      "fr": "Fondée à Brampton, en Ontario, avec une mission simple : un nettoyage honnête, fiable et minutieux auquel les familles du GTA peuvent se fier."
+    },
+    "image": "/media/photos/team-uniform-2.webp",
+    "imageAlt": {
+      "en": "A cleaning team in uniforms with their equipment",
+      "fr": "Une équipe de nettoyage en uniforme avec son équipement"
+    }
+  },
+  "storyTitle": {
+    "en": "Our story",
+    "fr": "Notre histoire"
+  },
+  "story": [
+    {
+      "en": "AL Cleaning Pro was founded in Brampton, Ontario, with a simple mission: provide honest, reliable and thorough cleaning services that families across the Greater Toronto Area can trust. What started as a small family operation keeps growing on the same principle: do the job right, every time.",
+      "fr": "AL Cleaning Pro a été fondée à Brampton, en Ontario, avec une mission simple : offrir des services de nettoyage honnêtes, fiables et minutieux auxquels les familles du Grand Toronto peuvent se fier. Ce qui a commencé comme une petite entreprise familiale continue de grandir sur le même principe : bien faire le travail, chaque fois."
+    },
+    {
+      "en": "As a family-owned and operated business, we understand the importance of a clean, healthy home. Every member of our team is treated like family, and every home we clean is treated like our own. We do not cut corners: we clean them.",
+      "fr": "En tant qu’entreprise familiale, nous savons à quel point une maison propre et saine est importante. Chaque membre de l’équipe est traité comme un membre de la famille, et chaque maison est traitée comme la nôtre. Nous ne bâclons pas les coins : nous les nettoyons."
+    },
+    {
+      "en": "Today we serve Brampton, Mississauga, Toronto, Vaughan, Caledon, Milton, Georgetown and the wider GTA, with professional cleaners and a commitment to excellence.",
+      "fr": "Aujourd’hui, nous desservons Brampton, Mississauga, Toronto, Vaughan, Caledon, Milton, Georgetown et l’ensemble du GTA, avec des nettoyeurs professionnels et un engagement envers l’excellence."
+    }
+  ],
+  "ownerTitle": {
+    "en": "Direct Family Oversight",
+    "fr": "Supervision Familiale Directe"
+  },
+  "ownerText": {
+    "en": "Unlike large franchises where you never meet the owner, AL Cleaning Pro maintains direct family oversight on every major job. We personally inspect quality and ensure every customer is delighted with the results.",
+    "fr": "Contrairement aux grandes franchises où vous ne rencontrez jamais le propriétaire, AL Cleaning Pro maintient une supervision familiale directe sur chaque travail important. Nous inspectons personnellement la qualité et veillons à ce que chaque client soit ravi des résultats."
+  },
+  "valuesTitle": {
+    "en": "What we stand for",
+    "fr": "Nos engagements"
+  },
+  "values": [
+    {
+      "title": {
+        "en": "Safety First",
+        "fr": "La Sécurité d'Abord"
+      },
+      "text": {
+        "en": "Every team member undergoes thorough background checks and is fully insured and bonded. We use non-toxic, eco-friendly cleaning products that are safe for children, pets, and the environment.",
+        "fr": "Chaque membre de l'équipe fait l'objet de vérifications approfondies et est entièrement assuré et cautionné. Nous utilisons des produits de nettoyage non toxiques et écologiques, sans danger pour les enfants, les animaux et l'environnement."
+      }
+    },
+    {
+      "title": {
+        "en": "Eco-Friendly Commitment",
+        "fr": "Engagement Écologique"
+      },
+      "text": {
+        "en": "We use biodegradable, phosphate-free cleaning solutions and HEPA-filter vacuums. Better for your home, better for the planet.",
+        "fr": "Nous utilisons des solutions biodégradables sans phosphate et des aspirateurs à filtre HEPA. Mieux pour votre maison, mieux pour la planète."
+      }
+    },
+    {
+      "title": {
+        "en": "Vetted Professionals",
+        "fr": "Professionnels Vérifiés"
+      },
+      "text": {
+        "en": "Our cleaning teams are carefully selected, extensively trained, and continuously evaluated. Every cleaner carries full identification and arrives in company uniform. Consistency and professionalism are our standards.",
+        "fr": "Nos équipes de nettoyage sont soigneusement sélectionnées, formées en profondeur et évaluées en continu. Chaque nettoyeur porte une pièce d'identité complète et arrive en uniforme d'entreprise. La constance et le professionnalisme sont nos normes."
+      }
+    },
+    {
+      "title": {
+        "en": "24-Hour Re-Clean Guarantee",
+        "fr": "Garantie de Re-Nettoyage sous 24h"
+      },
+      "text": {
+        "en": "If you are not completely satisfied with any area we have cleaned, call us within 24 hours and we will return to re-clean it at no additional charge. No questions asked. That is our promise.",
+        "fr": "Si vous n'êtes pas entièrement satisfait d'une zone que nous avons nettoyée, appelez-nous dans les 24 heures et nous reviendrons la nettoyer sans frais supplémentaires. Aucune question posée. C'est notre promesse."
+      }
+    }
+  ]
 }

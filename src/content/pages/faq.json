@@ -1,0 +1,103 @@
+{
+  "seo": {
+    "title": {
+      "en": "Cleaning FAQ: prices, supplies, guarantee | AL Cleaning Pro",
+      "fr": "FAQ nettoyage : prix, produits, garantie | AL Cleaning Pro"
+    },
+    "description": {
+      "en": "Answers about our cleaning services: do I need to be home, supplies, prices, the 24-hour re-clean promise, areas served and booking.",
+      "fr": "Réponses sur nos services : présence à la maison, produits, prix, retouche sous 24 heures, zones desservies et réservation."
+    },
+    "image": "/media/photos/dusting.webp"
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Questions",
+      "fr": "Questions"
+    },
+    "title": {
+      "en": "Good questions, straight answers.",
+      "fr": "Bonnes questions, réponses claires."
+    },
+    "lead": {
+      "en": "Everything people ask us before their first clean. Still wondering? Call or text 416-817-4825.",
+      "fr": "Tout ce qu’on nous demande avant un premier nettoyage. Une autre question? Appelez ou textez au 416 817-4825."
+    }
+  },
+  "general": [
+    {
+      "q": {
+        "en": "Do I need to be home during the cleaning?",
+        "fr": "Dois-je être présent pendant le nettoyage?"
+      },
+      "a": {
+        "en": "No. Many clients give us a key, a code or let us in and leave. Tell us what works for you when you book.",
+        "fr": "Non. Plusieurs clients nous laissent une clé ou un code, ou nous ouvrent puis partent. Dites-nous ce qui vous convient lors de la réservation."
+      }
+    },
+    {
+      "q": {
+        "en": "Do you bring your own supplies?",
+        "fr": "Apportez-vous vos produits?"
+      },
+      "a": {
+        "en": "Yes. We bring professional equipment and eco-friendly products. You only provide running water and electricity.",
+        "fr": "Oui. Nous apportons l’équipement professionnel et des produits écologiques. Vous fournissez seulement l’eau courante et l’électricité."
+      }
+    },
+    {
+      "q": {
+        "en": "What if I am not happy with the result?",
+        "fr": "Et si je ne suis pas satisfait?"
+      },
+      "a": {
+        "en": "Call us within 24 hours and we come back to re-clean the area at no extra charge.",
+        "fr": "Appelez-nous dans les 24 heures et nous revenons nettoyer la zone sans frais supplémentaires."
+      }
+    },
+    {
+      "q": {
+        "en": "How is the price calculated?",
+        "fr": "Comment le prix est-il calculé?"
+      },
+      "a": {
+        "en": "By service, number of bedrooms and bathrooms, and how often we come. Use the instant estimate to see it before you book.",
+        "fr": "Selon le service, le nombre de chambres et de salles de bain, et la fréquence. Utilisez l’estimation instantanée pour le voir avant de réserver."
+      }
+    },
+    {
+      "q": {
+        "en": "Which areas do you serve?",
+        "fr": "Quelles zones desservez-vous?"
+      },
+      "a": {
+        "en": "Brampton, Mississauga, Toronto, Vaughan, Caledon, Milton, Georgetown and the wider GTA.",
+        "fr": "Brampton, Mississauga, Toronto, Vaughan, Caledon, Milton, Georgetown et l’ensemble du GTA."
+      }
+    },
+    {
+      "q": {
+        "en": "Do you clean in French?",
+        "fr": "Le service est-il offert en français?"
+      },
+      "a": {
+        "en": "Yes: you can book, ask questions and get your quote in English or in French.",
+        "fr": "Oui : vous pouvez réserver, poser vos questions et recevoir votre devis en français ou en anglais."
+      }
+    },
+    {
+      "q": {
+        "en": "Can I book evenings or weekends?",
+        "fr": "Puis-je réserver le soir ou la fin de semaine?"
+      },
+      "a": {
+        "en": "Yes, evenings and weekends are available. Same-week dates are often possible.",
+        "fr": "Oui, les soirs et fins de semaine sont offerts. Souvent possible la même semaine."
+      }
+    }
+  ],
+  "generalTitle": {
+    "en": "General",
+    "fr": "Général"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "AL Cleaning Pro",
+  "url": "https://alcleaningpro.ca",
+  "phone": "416-817-4825",
+  "phoneLink": "+14168174825",
+  "email": "armeljoelkokea@yahoo.com",
+  "whatsapp": "14168174825",
+  "city": "Brampton",
+  "region": "ON",
+  "bookingUrl": "https://koalendar.com/e/al-cleaning-pro",
+  "taxRate": 0.13,
+  "socials": [
+    {
+      "name": "Facebook",
+      "icon": "ri-facebook-fill",
+      "url": "https://www.facebook.com/Alcleaningpro"
+    },
+    {
+      "name": "Instagram",
+      "icon": "ri-instagram-line",
+      "url": "https://www.instagram.com/Alcleaningpro"
+    },
+    {
+      "name": "TikTok",
+      "icon": "ri-tiktok-fill",
+      "url": "https://www.tiktok.com/@Alcleaningpro"
+    }
+  ]
+}

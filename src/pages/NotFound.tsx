@@ -1,14 +1,19 @@
-import { Link } from "react-router-dom";
-import copy from '../content/pages/notfound.json';
-// Text, images and links: src/content/pages/notfound.json (editable in the website editors).
+import { Link } from 'react-router-dom';
+import { useLang } from '../lib/i18n';
+import { services, ui } from '../lib/content';
+import Icon from '../components/Icon';
 
 export default function NotFound() {
+  const { t, to } = useLang();
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen text-center px-4">
-      <p className="text-7xl font-heading font-bold text-primary-600">{copy.main.text}</p>
-      <h1 className="text-2xl md:text-3xl font-semibold mt-6 text-foreground-900">{copy.main.title}</h1>
-      <p className="mt-3 text-base text-foreground-600 max-w-md">{copy.main.text2}</p>
-      <Link to="/" className="mt-8 inline-flex items-center gap-2 rounded-lg bg-primary-600 px-6 py-3 font-semibold text-white hover:bg-primary-700 transition-colors">{copy.main.text3}</Link>
-    </div>
+    <section className="wrap py-24 lg:py-32">
+      <p className="display text-8xl text-moss">404</p>
+      <h1 className="mt-6 text-4xl font-extrabold sm:text-6xl">{t(ui.c.notFoundTitle)}</h1>
+      <p className="mt-4 max-w-xl text-lg text-slate">{t(ui.c.notFoundText)}</p>
+      <Link to={to('/')} className="btn btn-ink mt-8">{t(ui.c.backHome)}<Icon name="arrow" className="h-4 w-4" /></Link>
+      <ul className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {services.items.map((s) => <li key={s.id}><Link to={to(`/services/${s.id}`)} className="block rounded-2xl bg-white p-5 font-bold ring-1 ring-line hover:ring-ink">{t(s.title)}</Link></li>)}
+      </ul>
+    </section>
   );
 }

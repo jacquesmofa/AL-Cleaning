@@ -1,0 +1,49 @@
+{
+  "seo": {
+    "title": {
+      "en": "Book a cleaning online | AL Cleaning Pro",
+      "fr": "Réserver un nettoyage en ligne | AL Cleaning Pro"
+    },
+    "description": {
+      "en": "Pick a date and time on our live calendar and book your cleaning in Brampton or the GTA. Confirmation by email.",
+      "fr": "Choisissez une date et une heure dans notre calendrier et réservez votre nettoyage à Brampton ou dans le GTA. Confirmation par courriel."
+    },
+    "image": "/media/photos/team-arriving.webp"
+  },
+  "hero": {
+    "eyebrow": {
+      "en": "Book online",
+      "fr": "Réserver en ligne"
+    },
+    "title": {
+      "en": "Pick a time. We will be there.",
+      "fr": "Choisissez l’heure. Nous serons là."
+    },
+    "lead": {
+      "en": "Choose your service and an open slot on the live calendar. Confirmation arrives by email.",
+      "fr": "Choisissez votre service et une plage libre dans le calendrier. La confirmation arrive par courriel."
+    }
+  },
+  "steps": [
+    {
+      "en": "Choose your slot",
+      "fr": "Choisissez votre plage"
+    },
+    {
+      "en": "Add your details and address",
+      "fr": "Ajoutez vos coordonnées et votre adresse"
+    },
+    {
+      "en": "Get your confirmation by email",
+      "fr": "Recevez votre confirmation par courriel"
+    }
+  ],
+  "open": {
+    "en": "Open the booking calendar",
+    "fr": "Ouvrir le calendrier de réservation"
+  },
+  "calendarNote": {
+    "en": "The calendar is provided by Koalendar and opens here on the page.",
+    "fr": "Le calendrier est fourni par Koalendar et s’ouvre ici même."
+  }
+}

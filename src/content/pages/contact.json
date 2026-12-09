@@ -1,13 +1,27 @@
 {
-  "form": {
-    "placeholder": "John Smith",
-    "placeholder2": "john@example.com",
-    "placeholder3": "(416) 555-0123",
-    "placeholder4": "e.g. Quote request",
-    "placeholder5": "Tell us how we can help..."
+  "seo": {
+    "title": {
+      "en": "Contact AL Cleaning Pro | 416-817-4825 | Brampton",
+      "fr": "Joindre AL Cleaning Pro | 416 817-4825 | Brampton"
+    },
+    "description": {
+      "en": "Call or text 416-817-4825, message us on WhatsApp or email. Family-owned cleaning in Brampton and the GTA, in English and French.",
+      "fr": "Appelez ou textez au 416 817-4825, écrivez-nous sur WhatsApp ou par courriel. Nettoyage familial à Brampton et dans le GTA, en français et en anglais."
+    },
+    "image": "/media/photos/team-van.webp"
   },
-  "map": {
-    "title": "AL Cleaning Pro Location",
-    "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11548.752105773754!2d-79.7624177!3d43.7315479!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b1592e22fbb5b%3A0x7cbcb9f9bc4b27b5!2sBrampton%2C%20ON!5e0!3m2!1sen!2sca!4v1690000000000!5m2!1sen!2sca"
+  "hero": {
+    "eyebrow": {
+      "en": "Contact",
+      "fr": "Nous joindre"
+    },
+    "title": {
+      "en": "Talk to a real person.",
+      "fr": "Parlez à une vraie personne."
+    },
+    "lead": {
+      "en": "Call, text, WhatsApp or email: the family answers. We reply within 24 hours.",
+      "fr": "Appelez, textez, WhatsApp ou courriel : c’est la famille qui répond. Réponse dans les 24 heures."
+    }
   }
 }

@@ -1,0 +1,262 @@
+{
+  "nav": {
+    "home": {
+      "en": "Home",
+      "fr": "Accueil"
+    },
+    "services": {
+      "en": "Services",
+      "fr": "Services"
+    },
+    "quote": {
+      "en": "Prices",
+      "fr": "Prix"
+    },
+    "areas": {
+      "en": "Areas",
+      "fr": "Zones"
+    },
+    "about": {
+      "en": "About",
+      "fr": "À propos"
+    },
+    "faq": {
+      "en": "FAQ",
+      "fr": "FAQ"
+    },
+    "contact": {
+      "en": "Contact",
+      "fr": "Contact"
+    },
+    "book": {
+      "en": "Book now",
+      "fr": "Réserver"
+    },
+    "menu": {
+      "en": "Menu",
+      "fr": "Menu"
+    },
+    "close": {
+      "en": "Close",
+      "fr": "Fermer"
+    },
+    "skip": {
+      "en": "Skip to content",
+      "fr": "Aller au contenu"
+    },
+    "allServices": {
+      "en": "All services",
+      "fr": "Tous les services"
+    }
+  },
+  "c": {
+    "getPrice": {
+      "en": "Get my price",
+      "fr": "Obtenir mon prix"
+    },
+    "call": {
+      "en": "Call",
+      "fr": "Appeler"
+    },
+    "text": {
+      "en": "Text",
+      "fr": "Texto"
+    },
+    "whatsapp": {
+      "en": "WhatsApp",
+      "fr": "WhatsApp"
+    },
+    "email": {
+      "en": "Email",
+      "fr": "Courriel"
+    },
+    "from": {
+      "en": "from",
+      "fr": "à partir de"
+    },
+    "learnMore": {
+      "en": "See details",
+      "fr": "Voir les détails"
+    },
+    "included": {
+      "en": "What is included",
+      "fr": "Ce qui est inclus"
+    },
+    "pricing": {
+      "en": "Pricing",
+      "fr": "Prix"
+    },
+    "faq": {
+      "en": "Questions",
+      "fr": "Questions"
+    },
+    "otherServices": {
+      "en": "Other services",
+      "fr": "Autres services"
+    },
+    "neighbourhoods": {
+      "en": "Neighbourhoods we serve",
+      "fr": "Quartiers desservis"
+    },
+    "headquarters": {
+      "en": "Home base",
+      "fr": "Notre base"
+    },
+    "service": {
+      "en": "Service",
+      "fr": "Service"
+    },
+    "bedrooms": {
+      "en": "Bedrooms",
+      "fr": "Chambres"
+    },
+    "bathrooms": {
+      "en": "Bathrooms",
+      "fr": "Salles de bain"
+    },
+    "frequency": {
+      "en": "How often",
+      "fr": "Fréquence"
+    },
+    "estimate": {
+      "en": "Your estimate",
+      "fr": "Votre estimation"
+    },
+    "beforeTax": {
+      "en": "before tax",
+      "fr": "avant taxes"
+    },
+    "save": {
+      "en": "You save",
+      "fr": "Vous économisez"
+    },
+    "perVisit": {
+      "en": "per visit",
+      "fr": "par visite"
+    },
+    "withTax": {
+      "en": "with HST",
+      "fr": "avec TVH"
+    },
+    "studio": {
+      "en": "Studio",
+      "fr": "Studio"
+    },
+    "sendTitle": {
+      "en": "Send this request",
+      "fr": "Envoyer cette demande"
+    },
+    "name": {
+      "en": "Your name",
+      "fr": "Votre nom"
+    },
+    "phone": {
+      "en": "Phone",
+      "fr": "Téléphone"
+    },
+    "address": {
+      "en": "Address or city",
+      "fr": "Adresse ou ville"
+    },
+    "date": {
+      "en": "Preferred date",
+      "fr": "Date souhaitée"
+    },
+    "notes": {
+      "en": "Anything we should know?",
+      "fr": "Quelque chose à savoir?"
+    },
+    "sendWhatsapp": {
+      "en": "Send by WhatsApp",
+      "fr": "Envoyer par WhatsApp"
+    },
+    "sendSms": {
+      "en": "Send by text message",
+      "fr": "Envoyer par texto"
+    },
+    "sendEmail": {
+      "en": "Send by email",
+      "fr": "Envoyer par courriel"
+    },
+    "sendHint": {
+      "en": "Your details open ready to send in the app you choose. Nothing is stored on this website.",
+      "fr": "Vos détails s’ouvrent prêts à envoyer dans l’application choisie. Rien n’est conservé sur ce site."
+    },
+    "msgHello": {
+      "en": "Hello AL Cleaning Pro! I would like a cleaning quote.",
+      "fr": "Bonjour AL Cleaning Pro! J’aimerais un devis de nettoyage."
+    },
+    "swipe": {
+      "en": "Swipe to see more",
+      "fr": "Glissez pour voir la suite"
+    },
+    "review": {
+      "en": "What a client says",
+      "fr": "Ce qu’en dit un client"
+    },
+    "rating": {
+      "en": "5 out of 5 stars",
+      "fr": "5 étoiles sur 5"
+    },
+    "hours": {
+      "en": "Hours",
+      "fr": "Heures"
+    },
+    "hoursValue": {
+      "en": "Evenings and weekends available",
+      "fr": "Soirs et fins de semaine offerts"
+    },
+    "followUs": {
+      "en": "Follow us",
+      "fr": "Suivez-nous"
+    },
+    "rights": {
+      "en": "All rights reserved.",
+      "fr": "Tous droits réservés."
+    },
+    "footerText": {
+      "en": "Family-owned cleaning in Brampton and across the GTA. Insured, eco-friendly, and backed by our 24-hour re-clean promise.",
+      "fr": "Nettoyage familial à Brampton et partout dans le GTA. Assuré, écologique, et appuyé par notre promesse de retouche sous 24 heures."
+    },
+    "notFoundTitle": {
+      "en": "This page was swept away.",
+      "fr": "Cette page a été balayée."
+    },
+    "notFoundText": {
+      "en": "The address may be old or mistyped. Here is everything we do.",
+      "fr": "L’adresse est peut-être ancienne ou mal saisie. Voici tout ce que nous faisons."
+    },
+    "backHome": {
+      "en": "Back to home",
+      "fr": "Retour à l’accueil"
+    },
+    "getQuoteIn": {
+      "en": "Get a price in",
+      "fr": "Obtenir un prix à"
+    },
+    "cleaningIn": {
+      "en": "Cleaning in",
+      "fr": "Nettoyage à"
+    },
+    "photo": {
+      "en": "Photo",
+      "fr": "Photo"
+    },
+    "of": {
+      "en": "of",
+      "fr": "sur"
+    },
+    "prev": {
+      "en": "Previous photo",
+      "fr": "Photo précédente"
+    },
+    "next": {
+      "en": "Next photo",
+      "fr": "Photo suivante"
+    },
+    "closeViewer": {
+      "en": "Close the photo",
+      "fr": "Fermer la photo"
+    }
+  }
+}

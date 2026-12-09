@@ -1,22 +1,19 @@
 # PLACEHOLDERS: AL Cleaning Pro (alcleaningpro.ca)
 
-Everything here is unconfirmed or temporary. Ask the client; do not invent.
+Nothing below is shown as a placeholder: unconfirmed items are simply left out, or listed here to confirm. Do not invent.
 
-## To confirm with the client (important)
-- **"5.0 Rating (500+ Reviews)"** (home page) and **"5.0 Average Rating across 500+ verified reviews"** (Reviews page): where are these reviews (Google? HomeStars?) and is the number real? If not, the text must change. The same claim was removed from the hidden Google data (structured data) on 17 Nov 2026, because Google penalises ratings it cannot verify.
-- **Reviews on the Reviews page** (`src/mocks/home.ts`, `reviews`): "OA (Orenda Automation Tech)", "Sarah M.", "James & Priya K.", "Linda T.", "Marcus D.", "Amanda R.", "David H.". Which are real customers who agreed to be quoted? Remove the others.
-- **"Fully Insured"**, **"We re-clean within 24h for free"**: confirm both promises.
-- **Our work / before-after gallery** (`workGallery`): the pictures are AI-made, shown as real jobs in named cities. Replace with real job photos or remove.
-- **About page team photo**: AI-made picture captioned "AL Cleaning Pro family team". Needs a real photo.
-- **Social links** (Facebook, Instagram, TikTok, X, LinkedIn `…/Alcleaningpro`): confirm each account exists.
-- **Logo**: no logo file in the project. The browser icon and share picture use an "AL" monogram in the site's blue until the real logo arrives.
+## Hidden since the redesign (9 Dec 2026)
+- "5.0 rating / 500+ reviews", "24/7 service", "one of the most trusted", "hundreds of families": removed (not verifiable).
+- Short reviews (Sarah M., James & Priya K., Linda T., Marcus D., Amanda R., David H.): hidden. Only the detailed OA (Orenda Automation Tech) move-out review is shown. Confirm it is real and may be quoted; send any other real reviews (ideally from Google).
+- "Our work" before/after gallery: AI pictures, removed. Send real job photos.
+- Online payment (Stripe / deposit): removed, it was never verified as connected.
 
-## Forms
-- Contact form and "Leave a review" form still post to Readdy (`readdy.ai/api/form/...`): messages may never reach the client. Move to Web3Forms with a key created for the client's email (Jacques creates the key; never paste a password in chat), then test that a message arrives.
-- Online payment (Stripe code in `CheckoutModal.tsx`): not verified as connected. Do not tell anyone payments work.
+## Still shown, please confirm
+- **Insured & bonded**, **background-checked cleaners**, **24-hour re-clean promise**, **eco-friendly / HEPA products**: the client's own promises from the old site.
+- **Prices** (residential from $120, deep $200, move $220, office $180, Airbnb $130, post-construction $250; bedroom/bathroom amounts; 15/10/5% frequency discounts).
+- **WhatsApp** on 416-817-4825 (wa.me/14168174825).
+- **Social links** (Facebook, Instagram, TikTok `…/Alcleaningpro`): confirm each account exists. X and LinkedIn were dropped.
+- **Koalendar** booking page `koalendar.com/e/al-cleaning-pro`: confirm it is the active calendar.
 
-## Pictures
-- 29 AI placeholder pictures (`readdy.ai/api/search-image`) remain across the site.
-
-## Editors
-- Google and sharing texts are in `src/content/seo.json`. Everything (wording EN/FR, services, reviews, prices, pictures) is editable in both editors since 17 Nov 2026.
+## Wanted
+- A real logo (the site uses an "AL" lemon tile), real team/job photos, a Google Business Profile link for reviews.
