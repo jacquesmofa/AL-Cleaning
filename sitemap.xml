@@ -1,105 +1,255 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Generated from src/content/seo.json on every build. -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://alcleaningpro.ca/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>1.0</priority>
-    <image:image><image:loc>https://alcleaningpro.ca/media/share.jpg</image:loc></image:image>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/"/>
   </url>
   <url>
     <loc>https://alcleaningpro.ca/services</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/services"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/services"/>
   </url>
   <url>
     <loc>https://alcleaningpro.ca/services/residential</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/services/residential"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/services/residential"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/services/residential"/>
   </url>
   <url>
     <loc>https://alcleaningpro.ca/services/deep-clean</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/services/deep-clean"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/services/deep-clean"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/services/deep-clean"/>
   </url>
   <url>
     <loc>https://alcleaningpro.ca/services/move</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/services/move"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/services/move"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/services/move"/>
   </url>
   <url>
     <loc>https://alcleaningpro.ca/services/office</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/services/office"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/services/office"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/services/office"/>
   </url>
   <url>
     <loc>https://alcleaningpro.ca/services/airbnb</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/services/airbnb"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/services/airbnb"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/services/airbnb"/>
   </url>
   <url>
     <loc>https://alcleaningpro.ca/services/post-construction</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://alcleaningpro.ca/about</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://alcleaningpro.ca/reviews</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://alcleaningpro.ca/areas</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://alcleaningpro.ca/areas/brampton</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://alcleaningpro.ca/areas/mississauga</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://alcleaningpro.ca/areas/toronto</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://alcleaningpro.ca/areas/vaughan</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://alcleaningpro.ca/areas/caledon</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://alcleaningpro.ca/areas/milton</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://alcleaningpro.ca/areas/georgetown</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/services/post-construction"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/services/post-construction"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/services/post-construction"/>
   </url>
   <url>
     <loc>https://alcleaningpro.ca/quote</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/quote"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/quote"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/quote"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/areas</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/areas/brampton</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas/brampton"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas/brampton"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas/brampton"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/areas/mississauga</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas/mississauga"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas/mississauga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas/mississauga"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/areas/toronto</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas/toronto"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas/toronto"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas/toronto"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/areas/vaughan</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas/vaughan"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas/vaughan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas/vaughan"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/areas/caledon</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas/caledon"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas/caledon"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas/caledon"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/areas/milton</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas/milton"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas/milton"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas/milton"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/areas/georgetown</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas/georgetown"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas/georgetown"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas/georgetown"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/about</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/about"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/about"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/faq"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/book</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/book"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/book"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/book"/>
   </url>
   <url>
     <loc>https://alcleaningpro.ca/contact</loc>
-    <lastmod>2026-12-04</lastmod>
-    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/contact"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/contact"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/services</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/services"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/services"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/services"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/services/residential</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/services/residential"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/services/residential"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/services/residential"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/services/deep-clean</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/services/deep-clean"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/services/deep-clean"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/services/deep-clean"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/services/move</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/services/move"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/services/move"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/services/move"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/services/office</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/services/office"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/services/office"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/services/office"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/services/airbnb</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/services/airbnb"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/services/airbnb"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/services/airbnb"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/services/post-construction</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/services/post-construction"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/services/post-construction"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/services/post-construction"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/quote</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/quote"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/quote"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/quote"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/areas</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/areas/brampton</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas/brampton"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas/brampton"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas/brampton"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/areas/mississauga</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas/mississauga"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas/mississauga"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas/mississauga"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/areas/toronto</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas/toronto"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas/toronto"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas/toronto"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/areas/vaughan</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas/vaughan"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas/vaughan"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas/vaughan"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/areas/caledon</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas/caledon"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas/caledon"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas/caledon"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/areas/milton</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas/milton"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas/milton"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas/milton"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/areas/georgetown</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/areas/georgetown"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/areas/georgetown"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/areas/georgetown"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/about</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/about"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/about"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/faq</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/faq"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/faq"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/faq"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/book</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/book"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/book"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/book"/>
+  </url>
+  <url>
+    <loc>https://alcleaningpro.ca/fr/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://alcleaningpro.ca/contact"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://alcleaningpro.ca/fr/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://alcleaningpro.ca/contact"/>
   </url>
 </urlset>
